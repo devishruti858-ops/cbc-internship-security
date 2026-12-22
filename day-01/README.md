@@ -6,7 +6,7 @@ What it printed: '-rw------- secret.txt' (600), --rw-r--r-- shared.txt(644), and
 
 What I learned: How numeric permissions('600' vs '644') restrict file access, and why 'chmod 777' is dangerous because it gives every user full read , write , and execute access allowing anyone to read sensitive data, modify or delete the file, or inject malicious code.
 
-![output](output_day1)
+![output](day-01/output_day1.png)
 
 > How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
 
