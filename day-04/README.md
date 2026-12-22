@@ -16,7 +16,7 @@ What I learned:  Passwords should be stored as hashes, not as plain text.
 - Plain SHA-256 is too fast for password storage.
 - hmac.compare_digest avoids leaking information through comparison timing.
 
-![output](day-04/output_day4.png)
+![output](output_day4.png)
 
 > How: open Day 4 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day4.png (that exact name) so the picture line shows it.
 
