@@ -1,12 +1,12 @@
 # Day 1: Linux, users and permissions
 
-What I built: ...
+What I built: A bash Script('day-01/permissions.sh')that creates 'secret.txt' and 'shared.txt' and sets their permissions with 'chmod 600' and 'chmod 644'. 
 
-What it printed: ...
+What it printed: '-rw------- secret.txt' (600), --rw-r--r-- shared.txt(644), and the logged-in user message.
 
-What I learned: ...
+What I learned: How numeric permissions('600' vs '644') restrict file access, and why 'chmod 777' is dangerous because it gives every user full read , write , and execute access allowing anyone to read sensitive data, modify or delete the file, or inject malicious code.
 
-![output](output_day1.png)
+![output](<img width="1254" height="250" alt="output_day1" src="https://github.com/user-attachments/assets/4610fad9-8e76-4a90-9734-51cd2dbae8de" />)
 
 > How: open Day 1 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day1.png (that exact name) so the picture line shows it.
 
