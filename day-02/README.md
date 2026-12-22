@@ -6,7 +6,7 @@ What it printed: 'checked 9 common ports on 127.0.0.1','OPEN 8000 (http-alt)', a
 
 What I learned: How TCP socket connections detect open ports , how ports map to services , and that port 8000('http-alt') was open because the script started a temporary local web server on it .
 
-![output](output_day2)
+![output](output_day2.png)
 
 > How: open Day 2 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day2.png (that exact name) so the picture line shows it.
 
