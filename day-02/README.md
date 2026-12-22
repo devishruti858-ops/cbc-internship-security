@@ -1,10 +1,10 @@
 # Day 2: Networks: IP, ports, services
 
-What I built: ...
+What I built: A local python port scanner ('day-02/port_scan.py') using 'socket' and 'http.server' to check 9 common ports on '127.0.0.1'.
 
-What it printed: ...
+What it printed: 'checked 9 common ports on 127.0.0.1','OPEN 8000 (http-alt)', and a note explaining why port 8000 was open.
 
-What I learned: ...
+What I learned: How TCP socket connections detect open ports , how ports map to services , and that port 8000('http-alt') was open because the script started a temporary local web server on it .
 
 ![output](output_day2.png)
 
