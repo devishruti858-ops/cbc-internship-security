@@ -1,10 +1,16 @@
 # Day 3: How the web talks: HTTP
 
-What I built: ...
+What I built: A Python script that reads the practice app's HTTP response headers and lists the missing security headers.
 
-What it printed: ...
+What it printed: Status 200 OK, and 5 missing security headers: Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Strict-Transport-Security, Referrer-Policy.
 
-What I learned: ...
+What I learned: A page can load fine (200 OK) and still lack browser protections.
+What each missing header protects against
+ Content-Security-Policy limits which scripts and resources can load, which reduces the damage from XSS.
+ X-Frame-Options stops other sites from framing the page to trick users into clicks (clickjacking).
+ X-Content-Type-Options (`nosniff`) stops the browser from guessing a different file type.
+ Strict-Transport-Security tells the browser to use only HTTPS. It takes effect only when sent over HTTPS.
+ Referrer-Policy controls how much of your page's address is shared with other sites.
 
 ![output](output_day3.png)
 
