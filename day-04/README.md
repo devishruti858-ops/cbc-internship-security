@@ -1,12 +1,22 @@
 # Day 4: Passwords and hashing
 
-What I built: ...
+What I built: A small Python script (day-04/passwords.py) that hashes passwords with a random
+salt using PBKDF2-SHA256, and checks a login attempt against the stored value.
 
-What it printed: ...
+What it printed: Stored value length: 97 characters
+Same password, different stored value: True
+Right password: True
+Wrong password: False
+Plain sha256 of 'password' (never store like this): 5e884898da280471...
 
-What I learned: ...
+What I learned:  Passwords should be stored as hashes, not as plain text.
+- A random salt makes the same password produce a different stored value each
+  time, which defeats precomputed lookup tables.
+- A deliberately slow hash makes guessing many passwords much more expensive.
+- Plain SHA-256 is too fast for password storage.
+- hmac.compare_digest avoids leaking information through comparison timing.
 
-![output](output_day4.png)
+![output](day-04/output_day4.png)
 
 > How: open Day 4 in your ByteClass classroom and do its 5 steps, all in the browser. Fill the 3 lines above. Upload your screenshot as output_day4.png (that exact name) so the picture line shows it.
 
