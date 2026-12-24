@@ -1,10 +1,10 @@
 # Day 6: OWASP Top 10 and your lab
 
-What I built: ...
+What I built: A Python script that visits 5 pages of the practice app and maps each to the OWASP Top 10 (2021) risk I will test.
 
-What it printed: ...
+What it printed: All 5 pages returned 200. The risks listed were A01, A03, A05 and A07, plus A02 found in the code.
 
-What I learned: ...
+What I learned:  /admin opens without logging in (status 200), which is broken access control.
 
 ![output](output_day6.png)
 
