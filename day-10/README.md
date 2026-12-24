@@ -1,10 +1,14 @@
 # Day 10: Secrets on GitHub
 
-What I built: ...
+What I built: A small Python secret scanner that checks the .py files in my repo for AWS keys, private keys, GitHub tokens and hard-coded passwords.
 
-What it printed: ...
+What it printed: Password in code  day-10/demo/settings.py:2
+    AWS access key    day-10/demo/settings.py:3
+    Password in code  practice-app/app.py:8
+    Findings: 3 | fix: move secrets to a .env file, add .env to .gitignore, rotate the key
 
-What I learned: ...
+What I learned: Deleting a leaked key is not enough, because it can remain in Git history. It must be rotated (replaced).
+
 
 ![output](output_day10.png)
 
