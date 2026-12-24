@@ -1,10 +1,13 @@
 # Day 5: File integrity checker
 
-What I built: ...
+What I built: A file integrity checker in Python. It takes a SHA-256 fingerprint of every file in a folder, saves them as a baseline, and compares the folder against it later to find new, changed and deleted files.
 
-What it printed: ...
+What it printed: Baseline saved for 3 files
+NEW      backdoor.sh
+CHANGED  config.txt
+DELETED  old.txt
 
-What I learned: ...
+What I learned: Changing even one setting, like port 80 to 8080, gives a file a completely different hash, so edits are easy to detect. Unchanged files like notes.txt aren't reported. The checker shows what changed, but not who changed it or why, and it's only reliable if an attacker can't also edit the baseline.
 
 ![output](output_day5.png)
 
