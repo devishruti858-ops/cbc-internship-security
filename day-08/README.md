@@ -1,10 +1,10 @@
 # Day 8: XSS and output escaping
 
-What I built: ...
+What I built: A small Python demo of cross-site scripting (XSS). It puts a comment containing a <script> tag into an HTML page twice, once as is and once escaped with html.escape().
 
-What it printed: ...
+What it printed: The unsafe version kept the real <script> tag (True). The safe version turned <, > and " into &lt;, &gt; and &quot;, so there was no script tag (False).
 
-What I learned: ...
+What I learned: User input shouldn't go into a page unescaped, because the browser may run it as code. Escaping makes the browser show it as plain text. A Content-Security-Policy header adds a second layer of defence by restricting which scripts can run, but it doesn't replace escaping.
 
 ![output](output_day8.png)
 
