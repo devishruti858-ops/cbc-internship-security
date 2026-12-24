@@ -1,10 +1,15 @@
 # Day 9: Log analysis: spot a brute force
 
-What I built: ...
+What I built: A Python script that reads an SSH authentication log, counts failed and successful logins for each IP address, and flags an IP as a possible brute force if it has at least 5 failures and more failures than successes.
 
-What it printed: ...
+What it printed: Log lines: 80 | failed logins: 25 | good logins: 55
+IP               failed  good
+203.0.113.9          12     0  <-- ALERT: possible brute force
+10.0.0.5              6    19
+192.168.1.20          5    17
+198.51.100.23         2     0
 
-What I learned: ...
+What I learned: Counting failures alone would cause false alarms. 10.0.0.5 and 192.168.1.20 both reached the limit of 5, but they also had many successful logins, which looks more like people mistyping passwords. 203.0.113.9 failed 12 times and never got in, so it was the only one flagged.
 
 ![output](output_day9.png)
 
