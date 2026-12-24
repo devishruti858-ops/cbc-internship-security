@@ -1,10 +1,13 @@
 # Day 7: SQL injection and the fix
 
-What I built: ...
+What I built: A small login demo using an in-memory SQLite database, with two versions of the same login function. One builds the SQL query with an f-string (vulnerable to SQL injection), and the other uses a parameterized query (fixed).
 
-What it printed: ...
+What it printed: Normal login, bad code : ('asha',)
+Attack, bad code       : ('admin',)  <- logged in as admin without the password!
+Attack, fixed code     : None
+Normal login, fixed    : ('asha',)
 
-What I learned: ...
+What I learned: If user input is pasted into a query string, the database can treat it as code. Entering admin' -- closes the quote around the name, and -- comments out the rest of the line, including the password check. With ? placeholders, the input is passed separately as data, so the database just looks for a user literally named admin' -- and finds none.
 
 ![output](output_day7.png)
 
